@@ -1,0 +1,18 @@
+Buatlah aplikasi berbasis web
+1. Consume json pada file json yg telah disediakan
+2. Tampilkan di grid table -> data digrouping berdasar tahun & bulan
+3. Page Add data
+4. Page Edit data
+5. View detail data
+Note: buat dengan bahasa yg dikuasai(jika bisa menggunakan react.js)
+Waktunya 24 jam
+Code bisa dishare via github
+Siapkan jg demo hasil jadi aplikasi yg sudah dibuat
+
+Mohon untuk membuat:
+- buat UI
+- buat API
+- buat database
+
+NOTES!
+Hasil coding/"ReadMe" file disarankan untuk dibuat sendiri tanpa menggunakan bantuan chatgpt karena waktu interview ada sesi untuk bahas detil mengenai solusi yang disubmit kandidat
